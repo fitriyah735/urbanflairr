@@ -1,0 +1,22 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#BEE7F8"/><stop offset="1" stop-color="#FFD7E0"/></linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFF5E6"/>
+  <g transform="translate(300,300)">
+    <circle r="180" fill="none" stroke="url(#g1)" stroke-width="22" stroke-linecap="round"/>
+    <!-- beads -->
+    <circle cx="180" cy="0" r="16" fill="#FDE2E4" stroke="#fff" stroke-width="3"/>
+<circle cx="151" cy="97" r="16" fill="#BEE7F8" stroke="#fff" stroke-width="3"/>
+<circle cx="74" cy="163" r="16" fill="#FFF5E6" stroke="#fff" stroke-width="3"/>
+<circle cx="-25" cy="178" r="16" fill="#FFD7E0" stroke="#fff" stroke-width="3"/>
+<circle cx="-117" cy="136" r="16" fill="#FDE2E4" stroke="#fff" stroke-width="3"/>
+<circle cx="-172" cy="50" r="16" fill="#BEE7F8" stroke="#fff" stroke-width="3"/>
+<circle cx="-172" cy="-50" r="16" fill="#FFF5E6" stroke="#fff" stroke-width="3"/>
+<circle cx="-117" cy="-136" r="16" fill="#FFD7E0" stroke="#fff" stroke-width="3"/>
+<circle cx="-25" cy="-178" r="16" fill="#FDE2E4" stroke="#fff" stroke-width="3"/>
+<circle cx="74" cy="-163" r="16" fill="#BEE7F8" stroke="#fff" stroke-width="3"/>
+<circle cx="151" cy="-97" r="16" fill="#FFF5E6" stroke="#fff" stroke-width="3"/>
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <rect width="100%" height="100%" fill="#BEE7F8"/>
+  <g transform="translate(300,300)">
+    <circle r="160" fill="#FFF5E6"/>
+    <circle cx="180" cy="0" r="16" fill="#FFF5E6" stroke="#fff" stroke-width="3"/>
+<circle cx="164" cy="73" r="16" fill="#FFD7E0" stroke="#fff" stroke-width="3"/>
+<circle cx="120" cy="133" r="16" fill="#BEE7F8" stroke="#fff" stroke-width="3"/>
+<circle cx="55" cy="171" r="16" fill="#FDE2E4" stroke="#fff" stroke-width="3"/>
+<circle cx="-18" cy="179" r="16" fill="#FFF5E6" stroke="#fff" stroke-width="3"/>
+<circle cx="-89" cy="155" r="16" fill="#FFD7E0" stroke="#fff" stroke-width="3"/>
+<circle cx="-145" cy="105" r="16" fill="#BEE7F8" stroke="#fff" stroke-width="3"/>
+<circle cx="-176" cy="37" r="16" fill="#FDE2E4" stroke="#fff" stroke-width="3"/>
+<circle cx="-176" cy="-37" r="16" fill="#FFF5E6" stroke="#fff" stroke-width="3"/>
+<circle cx="-145" cy="-105" r="16" fill="#FFD7E0" stroke="#fff" stroke-width="3"/>
+<circle cx="-90" cy="-155" r="16" fill="#BEE7F8" stroke="#fff" stroke-width="3"/>
+<circle cx="-18" cy="-179" r="16" fill="#FDE2E4" stroke="#fff" stroke-width="3"/>
+<circle cx="55" cy="-171" r="16" fill="#FFF5E6" stroke="#fff" stroke-width="3"/>
+<circle cx="120" cy="-133" r="16" fill="#FFD7E0" stroke="#fff" stroke-width="3"/>
+<circle cx="164" cy="-73" r="16" fill="#BEE7F8" stroke="#fff" stroke-width="3"/>
+  </g>
+</svg>
